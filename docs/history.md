@@ -4,6 +4,32 @@ Decisions and findings, newest first. One entry per finding: what was decided, w
 that showed it, what was tried and dropped, and the commits. Code comments point here instead of
 carrying dates and measurements.
 
+## 2026-11-29 One effect per game colour again; three channel arrows only for the custom colour
+
+Decision: the game's colours (yellow, teal, blue, cyan, fast travel metro, white) each have their own effect
+per brightness level again, `world_navigation_<colour>[_dim|_bright|_brightest].effect`, one arrow with the colour
+in its material. The three channel arrows (`world_navigation_rgb*`, 2026-11-24 below) draw only the custom colour.
+`tools/arrow_effects.py` builds the 24 effects and particles and repacks the archive.
+
+Why: players (a Nexus report on 2026-11-28, and Jack) saw the arrows break into red, green and blue speckles after
+driving a while, from 0.2.0 on. The material draws an arrow as dots thresholded from a scrolling noise
+(`fx_digital_noise_01_d`, `TexCoordSpeed` Y 0.05), and the three channel arrows each draw their own; once their
+noise is out of step, each channel's dots land in different places and the colour falls apart. Not reproduced
+here: 90 s standing, 4 minutes hovering and hops of 450 m up and 300 m sideways all kept the arrows yellow; what
+puts the channels out of step was not found, and script cannot reach the particles' noise. One arrow per colour
+cannot speckle.
+
+- The particles are the yellow one from before 2026-11-24 with the colour and multiplier set. Made from the red
+  channel particle instead, one arrow drew thin and dim: its alpha, lifetime and birth rate evaluators are empty
+  and it blends additively, which three stacked channels made up for.
+- Multiplier 15 at Normal for every colour (7.5 / 22.5 / 30 for the other levels), not the old effects' 7 for the
+  coloured ones: 7 drew the yellow arrows dimmer than the channel arrows players had since 2026-11-24, which the
+  brightness levels were tuned on. At 15 they look alike in screenshots, and the smoke test counts about as many
+  yellow arrow pixels (5,071 against 5,871 and 5,945 on the same spot).
+- A colour change between two effects (one game colour to another, or to and from the custom colour) respawns the
+  path's arrows, as a brightness change does.
+- The custom colour can still speckle.
+
 ## 2026-11-24 Following Let There Be Flight's route while flying
 
 Decision: with LTBF installed, while the player flies with something tracked, the arrows and the minimap's GPS line

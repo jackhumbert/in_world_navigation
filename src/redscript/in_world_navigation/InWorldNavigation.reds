@@ -1,10 +1,25 @@
-// how strongly the arrows glow: each level is its own effect, its channel arrows' colour multiplier 0.5, 1, 1.5
-// and 2 times Normal's (world_navigation_rgb[_dim|_bright|_brightest].effect)
+// how strongly the arrows glow: each level is its own effect, its colour multiplier 0.5, 1, 1.5 and 2 times
+// Normal's (world_navigation_<colour>[_dim|_bright|_brightest].effect)
 enum InWorldNavigationBrightness {
   Dim = 0,
   Normal = 1,
   Bright = 2,
   Brightest = 3
+}
+
+// The effect an arrow colour is drawn with. The game's colours each have their own (one arrow, the colour in its
+// material); the custom colour uses Rgb: a red, a green and a blue arrow drawn additively in the same place, each
+// one's alpha read from its own input ("red", "green", "blue"). Rgb is only for the custom colour: the material
+// draws an arrow as dots from a scrolling noise, and the three channel arrows' dots drift apart over time, so a
+// game colour drawn with it broke into red, green and blue speckles (docs/history.md, 2026-11-29).
+enum InWorldNavigationArrowEffect {
+  Yellow = 0,
+  Teal = 1,
+  Blue = 2,
+  Cyan = 3,
+  FastTravelMetro = 4,
+  White = 5,
+  Rgb = 6
 }
 
 enum InWorldNavigationMode {
@@ -166,9 +181,8 @@ public native class InWorldNavigation extends IScriptable {
   @runtimeProperty("ModSettings.description", "With Let There Be Flight 0.4.6 or later: while you fly, the arrows and the minimap's GPS line follow its flight route instead of the road route")
   let followFlightRoute: Bool = true;
 
-  // one arrow effect for every colour: a red, a green and a blue arrow drawn additively in the same place, each
-  // one's alpha read from its own blackboard input ("red", "green", "blue"), so any colour is three floats; one
-  // effect per InWorldNavigationBrightness, spawnedBrightness the one the arrows were spawned with
+  // the arrow effects, 4 per InWorldNavigationArrowEffect, one per InWorldNavigationBrightness; spawnedBrightness
+  // the brightness the arrows were spawned with
   let navPathResources: array<FxResource>;
   let spawnedBrightness: InWorldNavigationBrightness;
 
@@ -193,6 +207,7 @@ public native class InWorldNavigation extends IScriptable {
   let drawnLo: array<Int32>;
   let drawnCount: array<Int32>;
   let liveArrows: array<Int32>;
+  // per path: its colour, W the InWorldNavigationArrowEffect that draws it, XYZ the channels' alphas for Rgb
   let pathColor: array<Vector4>;
   // true: start the path afresh on its next update (first draw, hidden, or a layout setting changed)
   let pathDirty: array<Bool>;
@@ -213,6 +228,32 @@ public native class InWorldNavigation extends IScriptable {
     this.player = player;
     this.distanceToAnimate = 50.0;
     
+    // in InWorldNavigationArrowEffect order, each colour's in InWorldNavigationBrightness order
+    ArrayClear(this.navPathResources);
+    ArrayPush(this.navPathResources, Cast<FxResource>(r"user\\jackhumbert\\effects\\world_navigation_yellow_dim.effect"));
+    ArrayPush(this.navPathResources, Cast<FxResource>(r"user\\jackhumbert\\effects\\world_navigation_yellow.effect"));
+    ArrayPush(this.navPathResources, Cast<FxResource>(r"user\\jackhumbert\\effects\\world_navigation_yellow_bright.effect"));
+    ArrayPush(this.navPathResources, Cast<FxResource>(r"user\\jackhumbert\\effects\\world_navigation_yellow_brightest.effect"));
+    ArrayPush(this.navPathResources, Cast<FxResource>(r"user\\jackhumbert\\effects\\world_navigation_teal_dim.effect"));
+    ArrayPush(this.navPathResources, Cast<FxResource>(r"user\\jackhumbert\\effects\\world_navigation_teal.effect"));
+    ArrayPush(this.navPathResources, Cast<FxResource>(r"user\\jackhumbert\\effects\\world_navigation_teal_bright.effect"));
+    ArrayPush(this.navPathResources, Cast<FxResource>(r"user\\jackhumbert\\effects\\world_navigation_teal_brightest.effect"));
+    ArrayPush(this.navPathResources, Cast<FxResource>(r"user\\jackhumbert\\effects\\world_navigation_blue_dim.effect"));
+    ArrayPush(this.navPathResources, Cast<FxResource>(r"user\\jackhumbert\\effects\\world_navigation_blue.effect"));
+    ArrayPush(this.navPathResources, Cast<FxResource>(r"user\\jackhumbert\\effects\\world_navigation_blue_bright.effect"));
+    ArrayPush(this.navPathResources, Cast<FxResource>(r"user\\jackhumbert\\effects\\world_navigation_blue_brightest.effect"));
+    ArrayPush(this.navPathResources, Cast<FxResource>(r"user\\jackhumbert\\effects\\world_navigation_cyan_dim.effect"));
+    ArrayPush(this.navPathResources, Cast<FxResource>(r"user\\jackhumbert\\effects\\world_navigation_cyan.effect"));
+    ArrayPush(this.navPathResources, Cast<FxResource>(r"user\\jackhumbert\\effects\\world_navigation_cyan_bright.effect"));
+    ArrayPush(this.navPathResources, Cast<FxResource>(r"user\\jackhumbert\\effects\\world_navigation_cyan_brightest.effect"));
+    ArrayPush(this.navPathResources, Cast<FxResource>(r"user\\jackhumbert\\effects\\world_navigation_fast_travel_metro_dim.effect"));
+    ArrayPush(this.navPathResources, Cast<FxResource>(r"user\\jackhumbert\\effects\\world_navigation_fast_travel_metro.effect"));
+    ArrayPush(this.navPathResources, Cast<FxResource>(r"user\\jackhumbert\\effects\\world_navigation_fast_travel_metro_bright.effect"));
+    ArrayPush(this.navPathResources, Cast<FxResource>(r"user\\jackhumbert\\effects\\world_navigation_fast_travel_metro_brightest.effect"));
+    ArrayPush(this.navPathResources, Cast<FxResource>(r"user\\jackhumbert\\effects\\world_navigation_white_dim.effect"));
+    ArrayPush(this.navPathResources, Cast<FxResource>(r"user\\jackhumbert\\effects\\world_navigation_white.effect"));
+    ArrayPush(this.navPathResources, Cast<FxResource>(r"user\\jackhumbert\\effects\\world_navigation_white_bright.effect"));
+    ArrayPush(this.navPathResources, Cast<FxResource>(r"user\\jackhumbert\\effects\\world_navigation_white_brightest.effect"));
     ArrayPush(this.navPathResources, Cast<FxResource>(r"user\\jackhumbert\\effects\\world_navigation_rgb_dim.effect"));
     ArrayPush(this.navPathResources, Cast<FxResource>(r"user\\jackhumbert\\effects\\world_navigation_rgb.effect"));
     ArrayPush(this.navPathResources, Cast<FxResource>(r"user\\jackhumbert\\effects\\world_navigation_rgb_bright.effect"));
@@ -327,7 +368,7 @@ public native class InWorldNavigation extends IScriptable {
     return false;
   }
 
-  // An arrow colour as the three channel arrows' alphas: the sRGB colour in linear light (the material's colour
+  // The custom colour as the Rgb effect's three channel arrows' alphas: the sRGB colour in linear light (the material's colour
   // parameter is sRGB), times the material's colour multiplier over the channel arrows' 15 (the blackboard clamps
   // to 0..1, so the brightest colour sets the channels' multiplier; the coloured arrows had 7, white 15).
   // A higher channel multiplier with smaller alphas does not work: the material thins its dots out as alpha
@@ -335,7 +376,7 @@ public native class InWorldNavigation extends IScriptable {
   public static func ArrowColor(r: Int32, g: Int32, b: Int32, multiplier: Float) -> Vector4 {
     let scale = multiplier / 15.0;
     return new Vector4(InWorldNavigation.SrgbToLinear(r) * scale, InWorldNavigation.SrgbToLinear(g) * scale,
-      InWorldNavigation.SrgbToLinear(b) * scale, 1.0);
+      InWorldNavigation.SrgbToLinear(b) * scale, Cast<Float>(EnumInt(InWorldNavigationArrowEffect.Rgb)));
   }
 
   private static func SrgbToLinear(c: Int32) -> Float {
@@ -343,13 +384,17 @@ public native class InWorldNavigation extends IScriptable {
     return v <= 0.04045 ? v / 12.92 : PowF((v + 0.055) / 1.055, 2.4);
   }
 
-  // the colours of the old per-colour effects (world_navigation_<colour>.particle, before 2026-11-24)
-  public static func Yellow() -> Vector4 { return InWorldNavigation.ArrowColor(255, 230, 62, 7.0); }
-  public static func Teal() -> Vector4 { return InWorldNavigation.ArrowColor(0, 230, 188, 7.0); }
-  public static func Blue() -> Vector4 { return InWorldNavigation.ArrowColor(0, 134, 252, 7.0); }
-  public static func Cyan() -> Vector4 { return InWorldNavigation.ArrowColor(25, 215, 247, 7.0); }
-  public static func FastTravelMetro() -> Vector4 { return InWorldNavigation.ArrowColor(204, 128, 255, 7.0); }
-  public static func White() -> Vector4 { return InWorldNavigation.ArrowColor(255, 254, 254, 15.0); }
+  // a game colour: its own effect, the colour in the effect's material (tools/arrow_effects.py)
+  public static func GameColor(effect: InWorldNavigationArrowEffect) -> Vector4 {
+    return new Vector4(1.0, 1.0, 1.0, Cast<Float>(EnumInt(effect)));
+  }
+
+  public static func Yellow() -> Vector4 { return InWorldNavigation.GameColor(InWorldNavigationArrowEffect.Yellow); }
+  public static func Teal() -> Vector4 { return InWorldNavigation.GameColor(InWorldNavigationArrowEffect.Teal); }
+  public static func Blue() -> Vector4 { return InWorldNavigation.GameColor(InWorldNavigationArrowEffect.Blue); }
+  public static func Cyan() -> Vector4 { return InWorldNavigation.GameColor(InWorldNavigationArrowEffect.Cyan); }
+  public static func FastTravelMetro() -> Vector4 { return InWorldNavigation.GameColor(InWorldNavigationArrowEffect.FastTravelMetro); }
+  public static func White() -> Vector4 { return InWorldNavigation.GameColor(InWorldNavigationArrowEffect.White); }
 
   // use the state the game uses to determine the color
   public func GetColorForState(state: CName) -> Vector4 {
@@ -515,7 +560,8 @@ public native class InWorldNavigation extends IScriptable {
     let layout = new Vector4(this.spacing, Cast<Float>(this.maxPoints), this.verticalOffset, this.arrowSize);
     let look = new Vector4(this.opacity, this.distanceToFade, 0.0, 0.0);
     let applied = this.pathLayout[type];
-    if applied.X != layout.X || applied.Y != layout.Y || applied.Z != layout.Z {
+    // another effect (a game colour to another, or to the custom one) needs the arrows spawned anew
+    if applied.X != layout.X || applied.Y != layout.Y || applied.Z != layout.Z || color.W != this.pathColor[type].W {
       this.pathDirty[type] = true;
     }
     let resize = applied.W != layout.W;
@@ -729,7 +775,8 @@ public native class InWorldNavigation extends IScriptable {
       if !IsDefined(fx) {
         this.liveArrows[type] += 1;
       }
-      fx = GameInstance.GetFxSystem(this.player.GetGame()).SpawnEffect(this.navPathResources[EnumInt(this.brightness)], wt);
+      let effect = Cast<Int32>(this.pathColor[type].W) * 4 + EnumInt(this.brightness);
+      fx = GameInstance.GetFxSystem(this.player.GetGame()).SpawnEffect(this.navPathResources[effect], wt);
       this.slotFx[type][slot] = fx;
       // the effect's size is 2 times its input (the blackboard clamps to 0..1), so half the scale goes in
       fx.SetBlackboardValue(n"size", this.arrowSize * 0.5);
@@ -770,7 +817,12 @@ public native class InWorldNavigation extends IScriptable {
     }
   }
 
+  // a game colour's effect takes the alpha alone; the Rgb effect takes it times each channel
   private static func SetArrowColor(fx: ref<FxInstance>, color: Vector4, alpha: Float) {
+    if Cast<Int32>(color.W) != EnumInt(InWorldNavigationArrowEffect.Rgb) {
+      fx.SetBlackboardValue(n"alpha", alpha);
+      return;
+    }
     fx.SetBlackboardValue(n"red", color.X * alpha);
     fx.SetBlackboardValue(n"green", color.Y * alpha);
     fx.SetBlackboardValue(n"blue", color.Z * alpha);
