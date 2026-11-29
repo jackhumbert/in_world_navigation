@@ -1,0 +1,285 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "DataType": "CR2W",
+    "ArchiveFileName": ""
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceOnScreenEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Show arrows",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Enabled"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Can also be toggled with the key below",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Enabled-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Toggle arrows key",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-ToggleKey"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Requires Input Loader",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-ToggleKey-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Hide with the minimap",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-FollowMinimapVisibility"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Hide the arrows whenever the minimap is hidden (minimap setting, Limited HUD, HUD toggles). Off: they show without the minimap. Photo mode always hides them",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-FollowMinimapVisibility-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Display mode",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Mode"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Always",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Mode-Always"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "When Driving",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Mode-Driving"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "When Walking",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Mode-Walking"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Arrow spacing",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Spacing"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "In-game units between arrows",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Spacing-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Max number of arrows",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-MaxPoints"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Distance within arrows will fade",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-DistanceToFade"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Measures from player",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-DistanceToFade-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Arrow opacity",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Opacity"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Arrow brightness",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Brightness"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "How strongly the arrows glow: raise it if they wash out in daylight",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Brightness-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Dim",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Brightness-Dim"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Normal",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Brightness-Normal"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Bright",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Brightness-Bright"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Brightest",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Brightness-Brightest"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Arrow size",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-ArrowSize"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Scales the arrows from their base on the path",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-ArrowSize-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Custom arrow colour",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-UseCustomColor"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Off: the arrows take the minimap's colour for where they lead (yellow for quests). On: every arrow uses the colour below",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-UseCustomColor-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Arrow colour: red",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-CustomRed"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Arrow colour: green",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-CustomGreen"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Arrow colour: blue",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-CustomBlue"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Vertical offset",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-VerticalOffset"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Meters to raise (or lower) the arrows from the path",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-VerticalOffset-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Hide during autodrive",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-HideInAutodrive"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Hide as a passenger",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-HideAsPassenger"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Hide while someone else is driving (Delamain, quest rides)",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-HideAsPassenger-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Hide on the metro",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-HideOnMetro"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Follow flight route",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-FollowFlightRoute"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "With Let There Be Flight 0.4.6 or later: while you fly, the arrows and the minimap's GPS line follow its flight route instead of the road route",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-FollowFlightRoute-Description"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

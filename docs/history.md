@@ -4,6 +4,39 @@ Decisions and findings, newest first. One entry per finding: what was decided, w
 that showed it, what was tried and dropped, and the commits. Code comments point here instead of
 carrying dates and measurements.
 
+## 2026-11-29 Settings text in localization keys, every game language shipped
+
+Decision: every Mod Settings text (19 settings: names, descriptions, the Display mode and Arrow brightness values) is
+a key, `UI-InWorldNavigation-<Property>`, `-Description` and `-<EnumValue>`, with a file for each of the game's 19
+languages in the archive (`in_world_navigation\localization\<lang>.json`, listed in
+`src/archive_xl/in_world_navigation.archive.xl`). The mod's name stays English, as LTBF's does.
+
+Why: issues #24 (2022) and #47 (2025). Translators could not translate the Display mode values. The values were one
+quoted list, `ModSettings.displayValues` = `"Always", "When Driving", "When Walking"`, which Mod Settings never read:
+since its 2022 enum support (mod_settings 2c95644) it reads one attribute per value,
+`ModSettings.displayValues.<EnumValue>`, and without one shows the enum's own name. So the menu said Always, Driving
+and Walking, and editing the list changed nothing. Every other text was English in the script, so a translation had
+to ship an edited copy of `InWorldNavigation.reds`, which also puts an old script back over a newer release.
+
+- Every language ships: no community translation of this mod uses keys, so none is left to one (the standard's rule
+  for LTBF and Mod Settings). ArchiveXL lets another archive's entry for a key win, so a translator can still ship
+  their own file.
+- Written by Claude agents (one per few languages, not checked by native speakers) from the game's own onscreen
+  text (`cp2077_tools/localization/game_text.py`) and the terms settled for LTBF and Mod Settings. Game terms such
+  as minimap, Photo Mode, Autodrive and metro come from the game's keys (`UI-Settings-Interface-HUD-Minimap`,
+  `UI-Settings-ButtonMappings-Categories-Photo Mode`, `UI-Settings-ButtonMappings-Actions-VehicleAutodrive`). Input
+  Loader, Let There Be Flight, Limited HUD (mods) and Delamain stay as they are. The game has no text for the
+  brightness levels Dim, Bright and Brightest, so those are the agents' wording. Hungarian Opacity is
+  "átlátszósága" (the game's overhead-label background), not "homályossága" (its subtitle background, "dimness"),
+  which reads like the brightness setting.
+- `tools/check_localization.py` (in `build.yaml`) and `tools/pack_archive.py` are Mod Settings' with this repo's
+  paths. Repacked, the 68 effect files are byte-identical to the archive before.
+- Checked in game: `cp2077_tools/mods/in_world_navigation/loc_check.py --lang de-de --lang zh-cn`, every key's text
+  through GetLocalizedTextByKey and the settings page as Mod Settings reads it, in English, German and Simplified
+  Chinese (Display mode: Darstellungsmodus, Immer / Beim Fahren / Beim Gehen; 显示模式, 始终 / 驾驶时 / 行走时). The
+  on-screen language switches at runtime through `/language` `OnScreen` with no restart (the game's own Minimap key
+  turned to 小地图 too), and the check sets it back. The other 16 languages pass the key check but were not loaded.
+
 ## 2026-11-29 One effect per game colour again; three channel arrows only for the custom colour
 
 Decision: the game's colours (yellow, teal, blue, cyan, fast travel metro, white) each have their own effect

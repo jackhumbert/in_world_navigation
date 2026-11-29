@@ -1,0 +1,21 @@
+localization:
+  onscreens:
+    en-us: in_world_navigation\localization\en-us.json
+    ar-ar: in_world_navigation\localization\ar-ar.json
+    cz-cz: in_world_navigation\localization\cz-cz.json
+    de-de: in_world_navigation\localization\de-de.json
+    es-es: in_world_navigation\localization\es-es.json
+    es-mx: in_world_navigation\localization\es-mx.json
+    fr-fr: in_world_navigation\localization\fr-fr.json
+    hu-hu: in_world_navigation\localization\hu-hu.json
+    it-it: in_world_navigation\localization\it-it.json
+    jp-jp: in_world_navigation\localization\jp-jp.json
+    kr-kr: in_world_navigation\localization\kr-kr.json
+    pl-pl: in_world_navigation\localization\pl-pl.json
+    pt-br: in_world_navigation\localization\pt-br.json
+    ru-ru: in_world_navigation\localization\ru-ru.json
+    th-th: in_world_navigation\localization\th-th.json
+    tr-tr: in_world_navigation\localization\tr-tr.json
+    ua-ua: in_world_navigation\localization\ua-ua.json
+    zh-cn: in_world_navigation\localization\zh-cn.json
+    zh-tw: in_world_navigation\localization\zh-tw.json

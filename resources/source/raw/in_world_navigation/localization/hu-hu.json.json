@@ -1,0 +1,285 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "DataType": "CR2W",
+    "ArchiveFileName": ""
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceOnScreenEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Nyilak megjelenítése",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Enabled"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "A lenti gombbal is ki-be kapcsolható",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Enabled-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Nyilak ki-/bekapcsolása gomb",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-ToggleKey"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Az Input Loader szükséges hozzá",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-ToggleKey-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Elrejtés a minitérképpel",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-FollowMinimapVisibility"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Elrejti a nyilakat, amikor a minitérkép el van rejtve (minitérkép-beállítás, Limited HUD, HUD-kapcsolók). Kikapcsolva: minitérkép nélkül is látszanak. Fotómódban mindig el vannak rejtve",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-FollowMinimapVisibility-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Kijelzőmód",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Mode"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Mindig",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Mode-Always"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Vezetés közben",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Mode-Driving"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Gyaloglás közben",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Mode-Walking"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Nyilak távolsága",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Spacing"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Játékbeli egység a nyilak között",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Spacing-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Nyilak maximális száma",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-MaxPoints"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Nyilak elhalványulási távolsága",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-DistanceToFade"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "A játékostól mérve",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-DistanceToFade-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Nyilak átlátszósága",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Opacity"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Nyilak fényereje",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Brightness"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Mennyire világítanak a nyilak: növeld, ha nappal elmosódnak",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Brightness-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Tompa",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Brightness-Dim"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Normál",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Brightness-Normal"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Fényes",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Brightness-Bright"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Legfényesebb",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Brightness-Brightest"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Nyilak mérete",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-ArrowSize"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "A nyilakat az útvonalon lévő alapjuktól kiindulva méretezi",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-ArrowSize-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Egyéni nyílszín",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-UseCustomColor"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Ki: a nyilak a minitérkép színét veszik fel aszerint, hová vezetnek (sárga a küldetéseknél). Be: minden nyíl az alábbi színt használja",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-UseCustomColor-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Nyílszín: piros",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-CustomRed"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Nyílszín: zöld",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-CustomGreen"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Nyílszín: kék",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-CustomBlue"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Függőleges eltolás",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-VerticalOffset"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Ennyi méterrel emeli (vagy süllyeszti) a nyilakat az útvonalhoz képest",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-VerticalOffset-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Elrejtés AutoDrive alatt",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-HideInAutodrive"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Elrejtés utasként",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-HideAsPassenger"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Elrejti, amikor valaki más vezet (Delamain, küldetésbeli fuvarok)",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-HideAsPassenger-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Elrejtés a metrón",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-HideOnMetro"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Repülési útvonal követése",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-FollowFlightRoute"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Let There Be Flight 0.4.6 vagy újabb mellett: repülés közben a nyilak és a minitérkép GPS-vonala a repülési útvonalat követik a közúti útvonal helyett",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-FollowFlightRoute-Description"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

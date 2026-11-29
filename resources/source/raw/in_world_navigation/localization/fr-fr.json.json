@@ -1,0 +1,285 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "DataType": "CR2W",
+    "ArchiveFileName": ""
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceOnScreenEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Afficher les flèches",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Enabled"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Peut aussi être activé/désactivé avec la touche ci-dessous",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Enabled-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Touche Activer/Désactiver les flèches",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-ToggleKey"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Nécessite Input Loader",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-ToggleKey-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Masquer avec la mini-carte",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-FollowMinimapVisibility"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Masque les flèches dès que la mini-carte est masquée (option de mini-carte, Limited HUD, bascules de l'ATH). Désactivé : elles restent visibles sans mini-carte. Le mode photo les masque toujours",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-FollowMinimapVisibility-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Mode d'affichage",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Mode"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Toujours",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Mode-Always"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "En conduisant",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Mode-Driving"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "En marchant",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Mode-Walking"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Espacement des flèches",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Spacing"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Unités du jeu entre les flèches",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Spacing-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Nombre max. de flèches",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-MaxPoints"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Distance d'estompage",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-DistanceToFade"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Mesurée à partir du joueur",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-DistanceToFade-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Opacité des flèches",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Opacity"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Luminosité des flèches",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Brightness"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Intensité de la lueur des flèches : augmentez-la si elles se noient en plein jour",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Brightness-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Faible",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Brightness-Dim"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Normale",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Brightness-Normal"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Forte",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Brightness-Bright"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Maximale",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Brightness-Brightest"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Taille des flèches",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-ArrowSize"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Met les flèches à l'échelle à partir de leur base sur le trajet",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-ArrowSize-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Couleur de flèche personnalisée",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-UseCustomColor"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Désactivé : les flèches prennent la couleur utilisée par la mini-carte pour leur destination (jaune pour les missions). Activé : toutes les flèches utilisent la couleur ci-dessous",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-UseCustomColor-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Couleur des flèches : rouge",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-CustomRed"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Couleur des flèches : vert",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-CustomGreen"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Couleur des flèches : bleu",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-CustomBlue"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Décalage vertical",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-VerticalOffset"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Mètres pour relever (ou abaisser) les flèches par rapport au trajet",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-VerticalOffset-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Masquer en AutoDrive",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-HideInAutodrive"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Masquer en tant que passager",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-HideAsPassenger"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Masquer quand quelqu'un d'autre conduit (Delamain, trajets de mission)",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-HideAsPassenger-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Masquer dans le métro",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-HideOnMetro"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Suivre l'itinéraire de vol",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-FollowFlightRoute"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Avec Let There Be Flight 0.4.6 ou ultérieur : en vol, les flèches et la ligne GPS de la mini-carte suivent son itinéraire de vol au lieu de l'itinéraire routier",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-FollowFlightRoute-Description"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

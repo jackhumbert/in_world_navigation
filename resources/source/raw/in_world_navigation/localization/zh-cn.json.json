@@ -1,0 +1,285 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "DataType": "CR2W",
+    "ArchiveFileName": ""
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceOnScreenEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "显示箭头",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Enabled"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "也可用下方的按键切换",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Enabled-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "切换箭头按键",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-ToggleKey"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "需要 Input Loader",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-ToggleKey-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "随小地图隐藏",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-FollowMinimapVisibility"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "小地图隐藏时同时隐藏箭头（小地图设置、Limited HUD、HUD 开关）。关闭：没有小地图时箭头仍会显示。照片模式下始终隐藏箭头",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-FollowMinimapVisibility-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "显示模式",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Mode"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "始终",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Mode-Always"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "驾驶时",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Mode-Driving"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "行走时",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Mode-Walking"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "箭头间距",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Spacing"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "箭头之间的游戏内单位距离",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Spacing-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "箭头最大数量",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-MaxPoints"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "箭头淡出距离",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-DistanceToFade"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "以玩家为起点测量",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-DistanceToFade-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "箭头透明度",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Opacity"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "箭头亮度",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Brightness"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "箭头的发光强度：若在白天显得过淡，请调高",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Brightness-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "暗淡",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Brightness-Dim"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "正常",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Brightness-Normal"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "明亮",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Brightness-Bright"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "最亮",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Brightness-Brightest"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "箭头尺寸",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-ArrowSize"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "以箭头在路径上的底部为基点缩放箭头",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-ArrowSize-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "自定义箭头颜色",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-UseCustomColor"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "关闭：箭头沿用小地图中对应目的地的颜色（任务为黄色）。开启：所有箭头使用下方颜色",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-UseCustomColor-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "箭头颜色：红",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-CustomRed"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "箭头颜色：绿",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-CustomGreen"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "箭头颜色：蓝",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-CustomBlue"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "垂直偏移",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-VerticalOffset"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "箭头相对路径升高（或降低）的米数",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-VerticalOffset-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "智动驾驶时隐藏",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-HideInAutodrive"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "作为乘客时隐藏",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-HideAsPassenger"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "他人驾驶时隐藏（Delamain、任务乘车）",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-HideAsPassenger-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "乘坐地铁时隐藏",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-HideOnMetro"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "跟随飞行路线",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-FollowFlightRoute"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "配合 Let There Be Flight 0.4.6 或更高版本：飞行时，箭头和小地图的 GPS 线会跟随飞行路线，而不是道路路线",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-FollowFlightRoute-Description"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

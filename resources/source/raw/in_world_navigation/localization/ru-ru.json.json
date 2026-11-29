@@ -1,0 +1,285 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.0.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "DataType": "CR2W",
+    "ArchiveFileName": ""
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "JsonResource",
+      "cookingPlatform": "PLATFORM_PC",
+      "root": {
+        "HandleId": "0",
+        "Data": {
+          "$type": "localizationPersistenceOnScreenEntries",
+          "entries": [
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Показывать стрелки",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Enabled"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Также переключается клавишей ниже",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Enabled-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Клавиша переключения стрелок",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-ToggleKey"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Требуется Input Loader",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-ToggleKey-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Скрывать вместе с мини-картой",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-FollowMinimapVisibility"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Скрывать стрелки, когда скрыта мини-карта (параметр мини-карты, Limited HUD, переключение элементов интерфейса). Выкл.: стрелки видны и без мини-карты. В фоторежиме они скрыты всегда",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-FollowMinimapVisibility-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Режим отображения",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Mode"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Всегда",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Mode-Always"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "При езде",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Mode-Driving"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "При ходьбе",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Mode-Walking"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Расстояние между стрелками",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Spacing"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "В игровых единицах",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Spacing-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Макс. число стрелок",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-MaxPoints"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Дистанция затухания стрелок",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-DistanceToFade"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Отсчитывается от игрока",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-DistanceToFade-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Прозрачность стрелок",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Opacity"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Яркость стрелок",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Brightness"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Сила свечения стрелок: увеличьте, если днём они плохо видны",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Brightness-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Тусклая",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Brightness-Dim"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Обычная",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Brightness-Normal"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Яркая",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Brightness-Bright"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Максимальная",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-Brightness-Brightest"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Размер стрелок",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-ArrowSize"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Масштабирует стрелки от их основания на маршруте",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-ArrowSize-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Свой цвет стрелок",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-UseCustomColor"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Выкл.: стрелки берут цвет мини-карты для места назначения (жёлтый для заданий). Вкл.: все стрелки используют цвет ниже",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-UseCustomColor-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Цвет стрелок: красный",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-CustomRed"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Цвет стрелок: зелёный",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-CustomGreen"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Цвет стрелок: синий",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-CustomBlue"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Смещение по вертикали",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-VerticalOffset"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "На сколько метров приподнять (или опустить) стрелки относительно маршрута",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-VerticalOffset-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Скрывать при автопилоте",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-HideInAutodrive"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Скрывать, если вы пассажир",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-HideAsPassenger"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Скрывать, пока машиной управляет кто-то другой (Delamain, поездки по заданиям)",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-HideAsPassenger-Description"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Скрывать в метро",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-HideOnMetro"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "Следовать маршруту полёта",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-FollowFlightRoute"
+            },
+            {
+              "$type": "localizationPersistenceOnScreenEntry",
+              "femaleVariant": "С Let There Be Flight 0.4.6 или новее: во время полёта стрелки и линия маршрута на мини-карте следуют его маршруту полёта, а не дорожному",
+              "maleVariant": "",
+              "primaryKey": "0",
+              "secondaryKey": "UI-InWorldNavigation-FollowFlightRoute-Description"
+            }
+          ]
+        }
+      }
+    },
+    "EmbeddedFiles": []
+  }
+}

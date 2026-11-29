@@ -49,30 +49,32 @@ public native class InWorldNavigation extends IScriptable {
   public let player: ref<GameObject>;
   
   @runtimeProperty("ModSettings.mod", "In-World Navigation")
-  @runtimeProperty("ModSettings.displayName", "Show arrows")
-  @runtimeProperty("ModSettings.description", "Can also be toggled with the key below")
+  @runtimeProperty("ModSettings.displayName", "UI-InWorldNavigation-Enabled")
+  @runtimeProperty("ModSettings.description", "UI-InWorldNavigation-Enabled-Description")
   let enabled: Bool = true;
 
   @runtimeProperty("ModSettings.mod", "In-World Navigation")
-  @runtimeProperty("ModSettings.displayName", "Toggle arrows key")
-  @runtimeProperty("ModSettings.description", "Requires Input Loader")
+  @runtimeProperty("ModSettings.displayName", "UI-InWorldNavigation-ToggleKey")
+  @runtimeProperty("ModSettings.description", "UI-InWorldNavigation-ToggleKey-Description")
   let inWorldNavigationToggle: EInputKey = EInputKey.IK_Semicolon;
 
   @runtimeProperty("ModSettings.mod", "In-World Navigation")
-  @runtimeProperty("ModSettings.displayName", "Hide with the minimap")
-  @runtimeProperty("ModSettings.description", "Hide the arrows whenever the minimap is hidden (minimap setting, Limited HUD, HUD toggles). Off: they show without the minimap. Photo mode always hides them")
+  @runtimeProperty("ModSettings.displayName", "UI-InWorldNavigation-FollowMinimapVisibility")
+  @runtimeProperty("ModSettings.description", "UI-InWorldNavigation-FollowMinimapVisibility-Description")
   @runtimeProperty("ModSettings.dependency", "enabled")
   let followMinimapVisibility: Bool = false;
 
   @runtimeProperty("ModSettings.mod", "In-World Navigation")
-  @runtimeProperty("ModSettings.displayName", "Display mode")
-  @runtimeProperty("ModSettings.displayValues", "\"Always\", \"When Driving\", \"When Walking\"")
+  @runtimeProperty("ModSettings.displayName", "UI-InWorldNavigation-Mode")
+  @runtimeProperty("ModSettings.displayValues.Always", "UI-InWorldNavigation-Mode-Always")
+  @runtimeProperty("ModSettings.displayValues.Driving", "UI-InWorldNavigation-Mode-Driving")
+  @runtimeProperty("ModSettings.displayValues.Walking", "UI-InWorldNavigation-Mode-Walking")
   @runtimeProperty("ModSettings.dependency", "enabled")
   let mode: InWorldNavigationMode = InWorldNavigationMode.Driving;
 
   @runtimeProperty("ModSettings.mod", "In-World Navigation")
-  @runtimeProperty("ModSettings.displayName", "Arrow spacing")
-  @runtimeProperty("ModSettings.description", "In-game units between arrows")
+  @runtimeProperty("ModSettings.displayName", "UI-InWorldNavigation-Spacing")
+  @runtimeProperty("ModSettings.description", "UI-InWorldNavigation-Spacing-Description")
   @runtimeProperty("ModSettings.step", "0.5")
   @runtimeProperty("ModSettings.min", "0.5")
   @runtimeProperty("ModSettings.max", "20.0")
@@ -80,7 +82,7 @@ public native class InWorldNavigation extends IScriptable {
   let spacing: Float = 5.0;
 
   @runtimeProperty("ModSettings.mod", "In-World Navigation")
-  @runtimeProperty("ModSettings.displayName", "Max number of arrows")
+  @runtimeProperty("ModSettings.displayName", "UI-InWorldNavigation-MaxPoints")
   @runtimeProperty("ModSettings.step", "5")
   @runtimeProperty("ModSettings.min", "10")
   @runtimeProperty("ModSettings.max", "2000")
@@ -88,8 +90,8 @@ public native class InWorldNavigation extends IScriptable {
   let maxPoints: Int32 = 200;
 
   @runtimeProperty("ModSettings.mod", "In-World Navigation")
-  @runtimeProperty("ModSettings.displayName", "Distance within arrows will fade")
-  @runtimeProperty("ModSettings.description", "Measures from player")
+  @runtimeProperty("ModSettings.displayName", "UI-InWorldNavigation-DistanceToFade")
+  @runtimeProperty("ModSettings.description", "UI-InWorldNavigation-DistanceToFade-Description")
   @runtimeProperty("ModSettings.step", "1.0")
   @runtimeProperty("ModSettings.min", "0.0")
   @runtimeProperty("ModSettings.max", "100.0")
@@ -97,7 +99,7 @@ public native class InWorldNavigation extends IScriptable {
   let distanceToFade: Float = 25.0;
 
   @runtimeProperty("ModSettings.mod", "In-World Navigation")
-  @runtimeProperty("ModSettings.displayName", "Arrow opacity")
+  @runtimeProperty("ModSettings.displayName", "UI-InWorldNavigation-Opacity")
   @runtimeProperty("ModSettings.step", "0.05")
   @runtimeProperty("ModSettings.min", "0.05")
   @runtimeProperty("ModSettings.max", "1.0")
@@ -105,15 +107,18 @@ public native class InWorldNavigation extends IScriptable {
   let opacity: Float = 1.0;
 
   @runtimeProperty("ModSettings.mod", "In-World Navigation")
-  @runtimeProperty("ModSettings.displayName", "Arrow brightness")
-  @runtimeProperty("ModSettings.description", "How strongly the arrows glow: raise it if they wash out in daylight")
-  @runtimeProperty("ModSettings.displayValues", "\"Dim\", \"Normal\", \"Bright\", \"Brightest\"")
+  @runtimeProperty("ModSettings.displayName", "UI-InWorldNavigation-Brightness")
+  @runtimeProperty("ModSettings.description", "UI-InWorldNavigation-Brightness-Description")
+  @runtimeProperty("ModSettings.displayValues.Dim", "UI-InWorldNavigation-Brightness-Dim")
+  @runtimeProperty("ModSettings.displayValues.Normal", "UI-InWorldNavigation-Brightness-Normal")
+  @runtimeProperty("ModSettings.displayValues.Bright", "UI-InWorldNavigation-Brightness-Bright")
+  @runtimeProperty("ModSettings.displayValues.Brightest", "UI-InWorldNavigation-Brightness-Brightest")
   @runtimeProperty("ModSettings.dependency", "enabled")
   let brightness: InWorldNavigationBrightness = InWorldNavigationBrightness.Normal;
 
   @runtimeProperty("ModSettings.mod", "In-World Navigation")
-  @runtimeProperty("ModSettings.displayName", "Arrow size")
-  @runtimeProperty("ModSettings.description", "Scales the arrows from their base on the path")
+  @runtimeProperty("ModSettings.displayName", "UI-InWorldNavigation-ArrowSize")
+  @runtimeProperty("ModSettings.description", "UI-InWorldNavigation-ArrowSize-Description")
   @runtimeProperty("ModSettings.step", "0.05")
   @runtimeProperty("ModSettings.min", "0.25")
   @runtimeProperty("ModSettings.max", "2.0")
@@ -121,13 +126,13 @@ public native class InWorldNavigation extends IScriptable {
   let arrowSize: Float = 1.0;
 
   @runtimeProperty("ModSettings.mod", "In-World Navigation")
-  @runtimeProperty("ModSettings.displayName", "Custom arrow colour")
-  @runtimeProperty("ModSettings.description", "Off: the arrows take the minimap's colour for where they lead (yellow for quests). On: every arrow uses the colour below")
+  @runtimeProperty("ModSettings.displayName", "UI-InWorldNavigation-UseCustomColor")
+  @runtimeProperty("ModSettings.description", "UI-InWorldNavigation-UseCustomColor-Description")
   @runtimeProperty("ModSettings.dependency", "enabled")
   let useCustomColor: Bool = false;
 
   @runtimeProperty("ModSettings.mod", "In-World Navigation")
-  @runtimeProperty("ModSettings.displayName", "Arrow colour: red")
+  @runtimeProperty("ModSettings.displayName", "UI-InWorldNavigation-CustomRed")
   @runtimeProperty("ModSettings.step", "5")
   @runtimeProperty("ModSettings.min", "0")
   @runtimeProperty("ModSettings.max", "255")
@@ -135,7 +140,7 @@ public native class InWorldNavigation extends IScriptable {
   let customRed: Int32 = 255;
 
   @runtimeProperty("ModSettings.mod", "In-World Navigation")
-  @runtimeProperty("ModSettings.displayName", "Arrow colour: green")
+  @runtimeProperty("ModSettings.displayName", "UI-InWorldNavigation-CustomGreen")
   @runtimeProperty("ModSettings.step", "5")
   @runtimeProperty("ModSettings.min", "0")
   @runtimeProperty("ModSettings.max", "255")
@@ -143,7 +148,7 @@ public native class InWorldNavigation extends IScriptable {
   let customGreen: Int32 = 230;
 
   @runtimeProperty("ModSettings.mod", "In-World Navigation")
-  @runtimeProperty("ModSettings.displayName", "Arrow colour: blue")
+  @runtimeProperty("ModSettings.displayName", "UI-InWorldNavigation-CustomBlue")
   @runtimeProperty("ModSettings.step", "5")
   @runtimeProperty("ModSettings.min", "0")
   @runtimeProperty("ModSettings.max", "255")
@@ -151,8 +156,8 @@ public native class InWorldNavigation extends IScriptable {
   let customBlue: Int32 = 60;
 
   @runtimeProperty("ModSettings.mod", "In-World Navigation")
-  @runtimeProperty("ModSettings.displayName", "Vertical offset")
-  @runtimeProperty("ModSettings.description", "Meters to raise (or lower) the arrows from the path")
+  @runtimeProperty("ModSettings.displayName", "UI-InWorldNavigation-VerticalOffset")
+  @runtimeProperty("ModSettings.description", "UI-InWorldNavigation-VerticalOffset-Description")
   @runtimeProperty("ModSettings.step", "0.1")
   @runtimeProperty("ModSettings.min", "-1.0")
   @runtimeProperty("ModSettings.max", "3.0")
@@ -160,25 +165,25 @@ public native class InWorldNavigation extends IScriptable {
   let verticalOffset: Float = 0.0;
 
   @runtimeProperty("ModSettings.mod", "In-World Navigation")
-  @runtimeProperty("ModSettings.displayName", "Hide during autodrive")
+  @runtimeProperty("ModSettings.displayName", "UI-InWorldNavigation-HideInAutodrive")
   @runtimeProperty("ModSettings.dependency", "enabled")
   let hideInAutodrive: Bool = true;
 
   @runtimeProperty("ModSettings.mod", "In-World Navigation")
-  @runtimeProperty("ModSettings.displayName", "Hide as a passenger")
-  @runtimeProperty("ModSettings.description", "Hide while someone else is driving (Delamain, quest rides)")
+  @runtimeProperty("ModSettings.displayName", "UI-InWorldNavigation-HideAsPassenger")
+  @runtimeProperty("ModSettings.description", "UI-InWorldNavigation-HideAsPassenger-Description")
   @runtimeProperty("ModSettings.dependency", "enabled")
   let hideAsPassenger: Bool = true;
 
   @runtimeProperty("ModSettings.mod", "In-World Navigation")
-  @runtimeProperty("ModSettings.displayName", "Hide on the metro")
+  @runtimeProperty("ModSettings.displayName", "UI-InWorldNavigation-HideOnMetro")
   @runtimeProperty("ModSettings.dependency", "enabled")
   let hideOnMetro: Bool = true;
 
   // read by FlightRoute.cpp: off, LTBF's route is never taken
   @runtimeProperty("ModSettings.mod", "In-World Navigation")
-  @runtimeProperty("ModSettings.displayName", "Follow flight route")
-  @runtimeProperty("ModSettings.description", "With Let There Be Flight 0.4.6 or later: while you fly, the arrows and the minimap's GPS line follow its flight route instead of the road route")
+  @runtimeProperty("ModSettings.displayName", "UI-InWorldNavigation-FollowFlightRoute")
+  @runtimeProperty("ModSettings.description", "UI-InWorldNavigation-FollowFlightRoute-Description")
   let followFlightRoute: Bool = true;
 
   // the arrow effects, 4 per InWorldNavigationArrowEffect, one per InWorldNavigationBrightness; spawnedBrightness
