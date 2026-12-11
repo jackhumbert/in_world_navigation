@@ -5,7 +5,7 @@ struct InWorldNavigation : RED4ext::IScriptable {
   static RED4ext::Handle<InWorldNavigation> GetInstance();
   // true when the widget and all of its parents are visible with non-zero opacity
   static bool IsWidgetTreeVisible(RED4ext::WeakHandle<RED4ext::ink::Widget> widget);
-  // Time spent in the script Update, measured by the UpdateGPSPath hook, for the performance check in the smoke
+  // Time spent in the script Update, measured by the UpdateGPSPaths hook, for the performance check in the smoke
   // tools: "calls <n> (quest <q>, poi <p>), total <ms> ms, mean <us> us, max <us> us". Read-only.
   static RED4ext::CString GetUpdateStats();
   static void ResetUpdateStats();
