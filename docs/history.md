@@ -4,6 +4,16 @@ Decisions and findings, newest first. One entry per finding: what was decided, w
 that showed it, what was tried and dropped, and the commits. Code comments point here instead of
 carrying dates and measurements.
 
+## 2026-12-11 Game 2.51
+
+Game 2.51 inlined `MinimapContainerController::UpdateGPSPath`, so the hook moved to `UpdateGPSPaths` (11e4f4e) on
+SDK `new-types` with the 2.51 address work (102bdfb, 8f4f8a6). Smoke test passed 11/11 in game on 2.51 with
+RED4ext built from master, ArchiveXL and TweakXL built from master, and Codeware 1.22.0-beta.1: the log, the instance,
+display mode, colour, size and brightness through Mod Settings, arrows along the tracked objective's path (seen in the
+screenshot) and cleared on untracking. Still to do once those dependencies are released: the same test on the
+released builds, then a release. `LoadResRef.hpp` holds a hash gone in 2.51 (1157708450), but it is an
+uninstantiated template, so it never resolves.
+
 ## 2026-11-29 Settings text in localization keys, every game language shipped
 
 Decision: every Mod Settings text (19 settings: names, descriptions, the Display mode and Arrow brightness values) is
