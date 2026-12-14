@@ -4,6 +4,11 @@ Decisions and findings, newest first. One entry per finding: what was decided, w
 that showed it, what was tried and dropped, and the commits. Code comments point here instead of
 carrying dates and measurements.
 
+## 2026-12-14 Game 2.51 on the RED4ext 1.32.0 release
+
+The smoke test passed 11/11 with RED4ext v1.32.0 (the first release for 2.51), ArchiveXL v1.29.0-beta.3, TweakXL
+v1.13.0-beta.2 and Codeware v1.22.0-beta.2.
+
 ## 2026-12-12 Game 2.51 on the ArchiveXL and TweakXL betas
 
 The smoke test passed 11/11 again with the official ArchiveXL v1.29.0-beta.2 and TweakXL v1.13.0-beta.2, Codeware
