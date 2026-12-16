@@ -7,13 +7,13 @@ protected final func InitializePlayer(playerPuppet: ref<GameObject>) -> Void {
 }
 
 @addMethod(MinimapContainerController)
-public native func GetQuestMappin() -> ref<QuestMappin>;
+public native func GetQuestMappin() -> wref<QuestMappin>;
 
 @addField(MinimapContainerController)
 public native let questPoints: array<Vector4>;
 
 @addMethod(MinimapContainerController)
-public native func GetPOIMappin() -> ref<IMappin>;
+public native func GetPOIMappin() -> wref<IMappin>;
 
 @addField(MinimapContainerController)
 public native let poiPoints: array<Vector4>;

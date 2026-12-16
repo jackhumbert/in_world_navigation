@@ -40,31 +40,26 @@ void CastResRefToFxResource(RED4ext::IScriptable *aContext, RED4ext::CStackFrame
   }
 }
 
+// The getters hand out weak refs, as the controller holds them. A strong ref would keep the mappin alive in a
+// caller that holds it longer than a script call (CET until LuaJIT collects it), and the game only removes a
+// completed quest's mappin once no strong ref to it is left.
 void GetQuestMappin(RED4ext::IScriptable *aContext, RED4ext::CStackFrame *aFrame,
-                    RED4ext::Handle<RED4ext::game::mappins::QuestMappin> *aOut, int64_t a4) {
+                    RED4ext::WeakHandle<RED4ext::game::mappins::QuestMappin> *aOut, int64_t a4) {
   aFrame->code++; // skip ParamEnd
 
   if (aOut) {
     auto ms = reinterpret_cast<RED4ext::game::ui::MinimapContainerController *>(aContext);
-    if (!ms->questMappin.Expired()) {
-      *aOut = ms->questMappin.Lock();
-    } else {
-      *aOut = NULL;
-    }
+    *aOut = ms->questMappin;
   }
 }
 
 void GetPOIMappin(RED4ext::IScriptable *aContext, RED4ext::CStackFrame *aFrame,
-                  RED4ext::Handle<RED4ext::game::mappins::IMappin> *aOut, int64_t a4) {
+                  RED4ext::WeakHandle<RED4ext::game::mappins::IMappin> *aOut, int64_t a4) {
   aFrame->code++; // skip ParamEnd
 
   if (aOut) {
     auto ms = reinterpret_cast<RED4ext::game::ui::MinimapContainerController *>(aContext);
-    if (!ms->poiMappin.Expired()) {
-      *aOut = ms->poiMappin.Lock();
-    } else {
-      *aOut = NULL;
-    }
+    *aOut = ms->poiMappin;
   }
 }
 
